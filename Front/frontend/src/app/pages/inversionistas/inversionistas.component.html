@@ -1,0 +1,17 @@
+<h2>Inversionistas</h2>
+
+<input type="text" placeholder="Nombre" [(ngModel)]="nombre" />
+
+<input type="text" placeholder="Apellido" [(ngModel)]="apellido" />
+
+<input type="number" placeholder="Inversión" [(ngModel)]="inversion" />
+
+<button (click)="crear()">Guardar</button>
+
+<hr>
+
+<ul>
+  <li *ngFor="let i of lista">
+    {{ i.nombre }} {{ i.apellido }} - {{ i.inversion }}
+  </li>
+</ul>

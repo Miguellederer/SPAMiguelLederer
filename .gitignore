@@ -1,0 +1,30 @@
+# ===== Node / Backend =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno
+.env
+.env.*
+
+# ===== Angular / Frontend =====
+dist/
+.angular/
+.cache/
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== Sistema =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.iml
+
+# ===== Tests / Coverage =====
+coverage/
